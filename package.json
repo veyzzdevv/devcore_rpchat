@@ -1,0 +1,13 @@
+{
+  "name": "devcore_rpchat",
+  "version": "1.1.0",
+  "author": "DevCore",
+  "description": "Roleplay chat with its own look: proximity talk, /me, /do, /roll, whispers, private messages.",
+  "license": "MIT",
+  "mafiahub": {
+    "clientScripts": ["client/main.js"],
+    "serverScripts": ["server/main.js"],
+    "files": ["ui/**"],
+    "errorBehavior": "stop"
+  }
+}
